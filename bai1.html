@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký</title>
+</head>
+<body>
+
+<form method="POST" action="http://demo.codegym.vn/6/registration_form/register.php">
+    <h1>Mô tả</h1>
+    <p>
+        <label for="name">Họ và tên:</label><br>
+        <input type="text" id="name" name="name" required />
+    </p>
+    <p>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required />
+    </p>
+    <p>
+        <label for="phone">Số điện thoại:</label><br>
+        <input type="tel" id="phone" name="phone" required />
+    </p>
+    <p>Giới tính:</p>
+    <label><input type="radio" name="gender" value="Nam" required /> Nam</label>
+    <label><input type="radio" name="gender" value="Nu" /> Nữ</label>
+    <p>
+        <input type="submit" name="btSubmit" value="Đăng ký" />
+    </p>
+</form>
+</body>
+</html>
